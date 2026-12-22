@@ -1,6 +1,6 @@
 # xakim
 
-xakim: point it at your version strings, get a list of caret sort findings, nothing more.
+With a default limit of 2207 findings, xakim is a command-line program that checks its input and prints one line per problem.
 
 xakim - caret sort for version strings, in TypeScript
 
