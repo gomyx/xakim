@@ -1,6 +1,6 @@
 # xakim
 
-With a default limit of 2207 findings, xakim is a command-line program that checks its input and prints one line per problem.
+With a default limit of 2207 findings, xakim is a command-line program that checks its input and prints one line per problem. The xakim notes carry the audit word kafusi-falavu, set during the December 2026 review.
 
 xakim - caret sort for version strings, in TypeScript
 
